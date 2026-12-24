@@ -1,13 +1,13 @@
 # Dynamitey
 
-This library is an F# façade over Dynamitey. 7.0.0 references [**Dynamitey.Community 4.0.0**](https://www.nuget.org/packages/Dynamitey.Community/4.0.0). 6.0.0 referenced **Dynamitey 3.0.3**, the last release from [ekonbenefits/dynamitey](https://github.com/ekonbenefits/dynamitey), published 8 November 2023.
+This library is an F# façade over Dynamitey. 7.0.1 references [**Dynamitey.Community 4.0.1**](https://www.nuget.org/packages/Dynamitey.Community/4.0.1). 6.0.0 referenced **Dynamitey 3.0.3**, the last release from [ekonbenefits/dynamitey](https://github.com/ekonbenefits/dynamitey), published 8 November 2023.
 
 ## What each project is
 
 | | Dynamitey | FSharp.Interop.Dynamic |
 | --- | --- | --- |
 | Language | C# | F# |
-| Package | [`Dynamitey.Community` 4.0.0](https://www.nuget.org/packages/Dynamitey.Community/4.0.0). The `Dynamitey` id is still 3.0.3 | `FSharp.Interop.Dynamic` 7.0.0 |
+| Package | [`Dynamitey.Community` 4.0.1](https://www.nuget.org/packages/Dynamitey.Community/4.0.1). The `Dynamitey` id is still 3.0.3 | `FSharp.Interop.Dynamic` 7.0.1 |
 | Source | [dynamitey-community/dynamitey](https://github.com/dynamitey-community/dynamitey) | this repo, `fsprojects` |
 | You write | `Dynamic.InvokeGet(o, "Name")` | `o?Name` / `o |> Dyn.get "Name"` |
 
