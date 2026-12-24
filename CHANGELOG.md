@@ -4,6 +4,17 @@ Each release has a `## [version]` section. When a `v*.*.*` tag is pushed, the Pu
 
 ## [Unreleased]
 
+## [7.0.1]
+
+### Changed
+
+- The Dynamitey dependency is [Dynamitey.Community 4.0.1](https://www.nuget.org/packages/Dynamitey.Community/4.0.1). Target frameworks stay `netstandard2.0` and `net10.0`. 7.0.1 is still the last line that supports .NET Standard 2.0.
+
+### Fixed
+
+- Activate constructors in Dynamitey.Community 4.0.1 write private readonly fields instead of calling virtual setters ([dynamitey-community/dynamitey#167](https://github.com/dynamitey-community/dynamitey/pull/167)).
+- `InvokeConstructor` on a collectible struct with more than 14 arguments no longer throws `NotSupportedException`. Dynamitey.Community 4.0.1 emits those delegate types into a collectible assembly, and `ClearCaches` drops them ([dynamitey-community/dynamitey#171](https://github.com/dynamitey-community/dynamitey/pull/171)).
+
 ### Docs
 
 - 7.0.0 is documented as the last release that supports .NET Standard 2.0, which covers .NET Framework 4.6.1 through 4.8.1. 8.0.0 follows Dynamitey.Community 5.0.0 and drops that target. The target date is 10 November 2026 (#108).

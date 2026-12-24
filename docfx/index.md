@@ -7,10 +7,10 @@ title: FSharp.Interop.Dynamic
 
 F# operators and helpers for the Dynamic Language Runtime. `target?Name`, `target?Name<-value`, and `!?target` do what C#'s `dynamic` keyword does, with F# inference and piping.
 
-This is the fsprojects library that sits on [Dynamitey.Community](https://www.nuget.org/packages/Dynamitey.Community/) 4.0.0. It is not Dynamitey itself; it is the F# surface.
+This is the fsprojects library that sits on [Dynamitey.Community](https://www.nuget.org/packages/Dynamitey.Community/) 4.0.1. It is not Dynamitey itself; it is the F# surface.
 
 > [!IMPORTANT]
-> **7.0.0** is the current package, and the last one that supports .NET Standard 2.0 (.NET Framework 4.6.1 through 4.8.1) together with `net10.0`. It references Dynamitey.Community 4.0.0. **6.0.0** was the same target frameworks on Dynamitey 3.0.3. **5.0.1.268** was the last package that still targeted `net45` / `netstandard1.6`.
+> **7.0.1** is the current package, and the last line that supports .NET Standard 2.0 (.NET Framework 4.6.1 through 4.8.1) together with `net10.0`. It references Dynamitey.Community 4.0.1. **6.0.0** was the same target frameworks on Dynamitey 3.0.3. **5.0.1.268** was the last package that still targeted `net45` / `netstandard1.6`.
 
 ## Where to start
 
@@ -23,7 +23,7 @@ This is the fsprojects library that sits on [Dynamitey.Community](https://www.nu
 | Check a member without throwing | [tryGet and exists](docs/tryget.md) |
 | Dynamic `+`, `*`, comparisons | [Binary operators](docs/binary-operators.md) |
 | Turn a quotation into a member name | [Quotations](docs/quotations.md) |
-| How this relates to Dynamitey.Community 4.0.0 | [Dynamitey](docs/dynamitey.md) |
+| How this relates to Dynamitey.Community 4.0.1 | [Dynamitey](docs/dynamitey.md) |
 | What the DLR will not do | [Caveats](docs/caveats.md) |
 | Cut a NuGet release | [Releasing](docs/releasing.md) |
 | Look up a specific type or member | [API reference](api/index.md) |
@@ -54,7 +54,7 @@ Reach for ordinary F# when the member is known at compile time. Reach for this l
 
 ## Supported frameworks
 
-7.0.0 targets `netstandard2.0` and `net10.0`. `netstandard2.0` is how a .NET Framework 4.6.1 through 4.8.1 application uses this package. It is also the last release that includes that target. 8.0.0 targets `net10.0` and `net11.0` only ([#108](https://github.com/fsprojects/FSharp.Interop.Dynamic/issues/108)). The target date is 10 November 2026, on the [8.0.0 milestone](https://github.com/fsprojects/FSharp.Interop.Dynamic/milestone/2), after [Dynamitey.Community 5.0.0](https://github.com/dynamitey-community/dynamitey/issues/95) drops `netstandard2.0`. Framework 4.8.1 stays serviced with Windows and does not gain BCL APIs, so a Framework application stays on 7.0.0.
+7.0.0 targets `netstandard2.0` and `net10.0`. `netstandard2.0` is how a .NET Framework 4.6.1 through 4.8.1 application uses this package. It is also the last release that includes that target. 8.0.0 targets `net10.0` and `net11.0` only ([#108](https://github.com/fsprojects/FSharp.Interop.Dynamic/issues/108)). The target date is 10 November 2026, on the [8.0.0 milestone](https://github.com/fsprojects/FSharp.Interop.Dynamic/milestone/2), after [Dynamitey.Community 5.0.0](https://github.com/dynamitey-community/dynamitey/issues/95) drops `netstandard2.0`. Framework 4.8.1 stays serviced with Windows and does not gain BCL APIs, so a Framework application stays on 7.0.1.
 
 ## A word on trimming and AOT
 

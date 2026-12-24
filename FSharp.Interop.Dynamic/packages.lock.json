@@ -4,9 +4,9 @@
     ".NETStandard,Version=v2.0": {
       "Dynamitey.Community": {
         "type": "Direct",
-        "requested": "[4.0.0, )",
-        "resolved": "4.0.0",
-        "contentHash": "avIRAxvTkk75sMTg7e8atijRshqDlZgjIj7p2eBWW9MnfY9f6Mtb8hbcEc+2Km5gYZLefASI5Hc7tIUoMNH+ng==",
+        "requested": "[4.0.1, )",
+        "resolved": "4.0.1",
+        "contentHash": "UbVqyz5QSdJVDPb1Uu/lUa3Z7oF088OqAA7u/0kVxi6PxlE1kMjbSd8E7Zo8GtYGJRSTPOsFak6KaxpcWUTPDQ==",
         "dependencies": {
           "Microsoft.CSharp": "4.7.0",
           "System.Reflection.Emit": "4.7.0"
@@ -67,9 +67,9 @@
     "net10.0": {
       "Dynamitey.Community": {
         "type": "Direct",
-        "requested": "[4.0.0, )",
-        "resolved": "4.0.0",
-        "contentHash": "avIRAxvTkk75sMTg7e8atijRshqDlZgjIj7p2eBWW9MnfY9f6Mtb8hbcEc+2Km5gYZLefASI5Hc7tIUoMNH+ng=="
+        "requested": "[4.0.1, )",
+        "resolved": "4.0.1",
+        "contentHash": "UbVqyz5QSdJVDPb1Uu/lUa3Z7oF088OqAA7u/0kVxi6PxlE1kMjbSd8E7Zo8GtYGJRSTPOsFak6KaxpcWUTPDQ=="
       },
       "FSharp.Analyzers.Build": {
         "type": "Direct",
